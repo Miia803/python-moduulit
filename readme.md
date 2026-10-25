@@ -35,5 +35,6 @@ Tehtävät myöhästyivät palautuksesta
 5 tehtävä tehty
 6 tehtävä tehty
 7 tehvävä tehty
+8 tehtävä tehty
 9 tehtävä tehty
 
