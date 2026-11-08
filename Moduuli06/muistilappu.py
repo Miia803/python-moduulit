@@ -1,0 +1,3 @@
+#listarakenne
+minun_lista =[] 
+
