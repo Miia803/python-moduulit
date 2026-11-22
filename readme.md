@@ -45,3 +45,9 @@ Tehtävät myöhästyivät palautuksesta
 3 tehtävä tehty
 4 tehtävä tehty
 5 tehtävä tehty
+
+# Moduuli 7
+
+1 tehtävä tehty
+2 tehtävä tehty
+3 tehtävä tehty
