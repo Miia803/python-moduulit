@@ -51,3 +51,13 @@ Tehtävät myöhästyivät palautuksesta
 1 tehtävä tehty
 2 tehtävä tehty
 3 tehtävä tehty
+
+#Kertaustehtävät 23.11.
+1 tehtävä tehty
+2 tehtävä tehty
+3 tehtävä tehty
+
+Tietorakenteet
+1 tehtävä tehty
+2 tehtävä tehty
+3 tehtävä tehty mutta sain tupla kpl sanat, ja ei enää ajatus pyörinyt
