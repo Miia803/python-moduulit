@@ -52,7 +52,7 @@ Tehtävät myöhästyivät palautuksesta
 2 tehtävä tehty
 3 tehtävä tehty
 
-#Kertaustehtävät 23.11.
+# Kertaustehtävät 23.11.
 1 tehtävä tehty
 2 tehtävä tehty
 3 tehtävä tehty
